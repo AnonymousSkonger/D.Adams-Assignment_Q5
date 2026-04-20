@@ -1,0 +1,58 @@
+/* Basic page styling */ 
+body {
+    font-family: Arial, sans-serif;
+    background: #72dfe1;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* Container layout */ 
+.container {
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: #71fbcd;
+}
+
+/* Headings */
+h1 {
+    grid-column: span 2;
+    text-align: center;
+}
+/* Labels */
+label {
+    font-weight: bold; 
+}
+
+/* Inputs */
+input {
+    padding: 8px;
+    font-size: 16px;
+}
+
+/* Button styling with focus */
+button {
+    grid-column: span 2;
+    padding: 10px;
+    background: #ee33f2;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+button:hover {
+    background: #aa145f;
+    outline: none;
+}
+
+/* Output area */
+#output {
+    grid-column: span 2;
+    margin-top: 10px;
+    background: #f9c17b;
+    padding: 10px;
+    border-radius: 10px;
+}
